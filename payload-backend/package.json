@@ -1,0 +1,29 @@
+{
+  "name": "payload-backend",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "build": "tsc",
+    "generate:types": "payload generate:types",
+    "db:migrate": "wrangler d1 migrations apply premier_db",
+    "db:seed": "wrangler d1 execute premier_db --file=./seed.sql"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.24.0",
+  "dependencies": {
+    "@payloadcms/db-sqlite": "^3.68.5",
+    "payload": "^3.68.5"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20251216.0",
+    "@types/node": "^25.0.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3",
+    "wrangler": "^4.54.0"
+  }
+}

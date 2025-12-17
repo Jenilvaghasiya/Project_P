@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Environment variables
+.env
+.env.local
+
+# Database
+local.db
+*.db
+
+# Build output
+dist/
+.wrangler/
+
+# Logs
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Payload generated files
+payload-types.ts
+
+# Media uploads
+media/
